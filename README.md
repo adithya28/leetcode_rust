@@ -1,6 +1,6 @@
-# 50 LeetCode Solutions in Rust
+# 100 LeetCode Solutions in Rust
 
-A collection of 50 LeetCode easy and medium problems solved in Rust.
+A collection of 100 LeetCode easy and medium problems solved in Rust.
 
 Every file is a standalone program with its own `main` function that runs
 example inputs and prints the expected answers. Run any of them with:
@@ -66,3 +66,53 @@ No fancy idioms, no traits, no generics, no design patterns.
 | 48 | 48_first_unique_character.rs | First Unique Character in a String | Easy |
 | 49 | 49_ransom_note.rs | Ransom Note | Easy |
 | 50 | 50_isomorphic_strings.rs | Isomorphic Strings | Easy |
+| 51 | 51_reverse_integer.rs | Reverse Integer | Medium |
+| 52 | 52_palindrome_number.rs | Palindrome Number | Easy |
+| 53 | 53_roman_to_integer.rs | Roman to Integer | Easy |
+| 54 | 54_integer_to_roman.rs | Integer to Roman | Medium |
+| 55 | 55_remove_duplicates_from_sorted_array.rs | Remove Duplicates from Sorted Array | Easy |
+| 56 | 56_remove_element.rs | Remove Element | Easy |
+| 57 | 57_implement_strstr.rs | Implement strStr() | Easy |
+| 58 | 58_length_of_last_word.rs | Length of Last Word | Easy |
+| 59 | 59_count_and_say.rs | Count and Say | Medium |
+| 60 | 60_pascals_triangle.rs | Pascal's Triangle | Easy |
+| 61 | 61_excel_sheet_column_number.rs | Excel Sheet Column Number | Easy |
+| 62 | 62_power_of_two.rs | Power of Two | Easy |
+| 63 | 63_happy_number.rs | Happy Number | Easy |
+| 64 | 64_number_of_1_bits.rs | Number of 1 Bits | Easy |
+| 65 | 65_reverse_bits.rs | Reverse Bits | Easy |
+| 66 | 66_reverse_words_in_string_3.rs | Reverse Words in a String III | Easy |
+| 67 | 67_add_strings.rs | Add Strings | Easy |
+| 68 | 68_max_consecutive_ones.rs | Max Consecutive Ones | Easy |
+| 69 | 69_find_pivot_index.rs | Find Pivot Index | Easy |
+| 70 | 70_backspace_string_compare.rs | Backspace String Compare | Easy |
+| 71 | 71_find_all_numbers_disappeared.rs | Find All Numbers Disappeared in an Array | Easy |
+| 72 | 72_intersection_of_two_arrays.rs | Intersection of Two Arrays | Easy |
+| 73 | 73_next_greater_element_1.rs | Next Greater Element I | Easy |
+| 74 | 74_min_cost_climbing_stairs.rs | Min Cost Climbing Stairs | Easy |
+| 75 | 75_valid_mountain_array.rs | Valid Mountain Array | Easy |
+| 76 | 76_next_permutation.rs | Next Permutation | Medium |
+| 77 | 77_permutations.rs | Permutations | Medium |
+| 78 | 78_combination_sum.rs | Combination Sum | Medium |
+| 79 | 79_subsets.rs | Subsets | Medium |
+| 80 | 80_letter_combinations_of_phone.rs | Letter Combinations of a Phone Number | Medium |
+| 81 | 81_generate_parentheses.rs | Generate Parentheses | Medium |
+| 82 | 82_reverse_words_in_a_string.rs | Reverse Words in a String | Medium |
+| 83 | 83_multiply_strings.rs | Multiply Strings | Medium |
+| 84 | 84_gas_station.rs | Gas Station | Medium |
+| 85 | 85_find_peak_element.rs | Find Peak Element | Medium |
+| 86 | 86_daily_temperatures.rs | Daily Temperatures | Medium |
+| 87 | 87_asteroid_collision.rs | Asteroid Collision | Medium |
+| 88 | 88_remove_k_digits.rs | Remove K Digits | Medium |
+| 89 | 89_longest_repeating_char_replacement.rs | Longest Repeating Character Replacement | Medium |
+| 90 | 90_permutation_in_string.rs | Permutation in String | Medium |
+| 91 | 91_sort_characters_by_frequency.rs | Sort Characters by Frequency | Medium |
+| 92 | 92_merge_intervals.rs | Merge Intervals | Medium |
+| 93 | 93_minimum_size_subarray_sum.rs | Minimum Size Subarray Sum | Medium |
+| 94 | 94_decode_ways.rs | Decode Ways | Medium |
+| 95 | 95_word_break.rs | Word Break | Medium |
+| 96 | 96_palindromic_substrings.rs | Palindromic Substrings | Medium |
+| 97 | 97_longest_increasing_subsequence.rs | Longest Increasing Subsequence | Medium |
+| 98 | 98_number_of_islands.rs | Number of Islands | Medium |
+| 99 | 99_search_a_2d_matrix.rs | Search a 2D Matrix | Medium |
+| 100 | 100_find_first_and_last_position.rs | Find First and Last Position of Element in Sorted Array | Medium |
